@@ -1,0 +1,21 @@
+{
+  "name": "ridho-digital-studio-v7",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RIDHO Digital Studio V7 - Cinematic HyperMotion 2.5D Product Landing Page Generator",
+  "scripts": {
+    "sync-assets": "node scripts/sync-assets.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "jszip": "^3.10.1",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

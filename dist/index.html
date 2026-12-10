@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>MIXIO — Wireless Earbuds | RIDHO Digital Studio V7</title>
+    <meta
+      name="description"
+      content="Cinematic 2.5D HyperMotion product showcase engineered with Three.js, GLSL shaders, and GSAP ScrollTrigger."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-tsjtkNnr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BTzBWf37.css">
+  </head>
+  <body>
+    <!-- Fixed Cinematic 3D Stage -->
+    <div class="stage-backdrop" aria-hidden="true">
+      <div class="ambient-glow glow-a"></div>
+      <div class="ambient-glow glow-b"></div>
+    </div>
+
+    <canvas id="hypermotion-canvas" aria-label="Interactive 2.5D Product Showcase"></canvas>
+
+    <!-- Graceful Non-WebGL Fallback -->
+    <div id="webgl-fallback-stage" class="webgl-fallback" hidden>
+      <img class="fallback-product" alt="Product visual" />
+    </div>
+
+    <div id="stage-loader" class="stage-loader">
+      <div class="loader-ring"></div>
+      <span>Initializing 2.5D HyperMotion Stage...</span>
+    </div>
+
+    <!-- Minimal Editorial Navigation -->
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-brand">
+          <span class="brand-mark"></span>
+          <span id="nav-brand-label">MIXIO</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary sections">
+          <a href="#scene-reveal">Scenes</a>
+          <a href="#benefits">Benefits</a>
+          <a href="#specs">Specs</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="nav-actions">
+          <span id="engine-status-pill" class="engine-pill">WEBGL 2.5D</span>
+          <button type="button" class="btn btn-studio js-open-studio" data-studio-tab="visual">
+            Client Studio
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Floating Scene Director Dock -->
+    <nav id="scene-dock" class="scene-dock" aria-label="Cinematic Scene Navigator"></nav>
+
+    <!-- Main 10-Section Editorial Experience -->
+    <main class="page-flow">
+      <!-- 1. CINEMATIC HERO -->
+      <section id="hero" class="section-stage section-hero">
+        <div class="container hero-grid">
+          <div id="hero-copy-slot" class="hero-copy"></div>
+          <div class="hero-visual-spacer" aria-hidden="true"></div>
+        </div>
+        <a href="#scene-reveal" class="scroll-cue">
+          <span>Scroll to Enter 5-Scene HyperMotion</span>
+          <i></i>
+        </a>
+      </section>
+
+      <!-- 2. SCENE 01 — MACRO PRODUCT REVEAL -->
+      <section id="scene-reveal" class="section-stage scene-block">
+        <div class="container scene-hud align-left">
+          <div class="scene-card glass-card">
+            <span class="scene-kicker">SCENE 01 &middot; MACRO REVEAL</span>
+            <h2>Emerge From Pure Darkness</h2>
+            <p>
+              A razor-thin accent beam slices the void before an aggressive camera dolly-in scales
+              the silhouette forward under a precision contour light sweep.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SCENE 02 — HYPERMOTION EXPLOSION -->
+      <section id="scene-explosion" class="section-stage scene-block">
+        <div class="container scene-hud align-right">
+          <div class="scene-card glass-card">
+            <span class="scene-kicker">SCENE 02 &middot; HYPERMOTION EXPLOSION</span>
+            <h2>Kinetic 2.5D Expansion</h2>
+            <p>
+              Speed-ramped propulsion drives depth-strata relief, optical refraction layers,
+              kinetic light streaks, and radial particles into slow-motion suspension before
+              snapping back cleanly.
+            </p>
+            <p id="scene-explosion-note" class="hud-telemetry"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SCENE 03 — DYNAMIC ORBIT -->
+      <section id="scene-orbit" class="section-stage scene-block">
+        <div class="container scene-hud align-left">
+          <div class="scene-card glass-card">
+            <span class="scene-kicker">SCENE 03 &middot; DYNAMIC ORBIT</span>
+            <h2>Sculpted 2.5D Perspective</h2>
+            <p>
+              Camera azimuth and elevation sweep around the depth-mapped surface above a
+              reflective studio floor while dual rim lights trace the silhouette contours.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SCENE 04 — ENERGY IMPACT -->
+      <section id="scene-impact" class="section-stage scene-block">
+        <div class="container scene-hud align-right">
+          <div class="scene-card glass-card">
+            <span class="scene-kicker">SCENE 04 &middot; ENERGY IMPACT</span>
+            <h2>Synchronized Shockwave</h2>
+            <p>
+              High-velocity entry triggers dual GLSL plasma rings, procedural chromatic surface
+              distortion, radial spark bursts, and tactile camera shake.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. PRODUCT BENEFITS -->
+      <section id="benefits" class="section-editorial">
+        <div class="container split-layout">
+          <div class="editorial-col">
+            <span class="scene-kicker">06 &middot; PRODUCT HIGHLIGHTS</span>
+            <h2 class="section-title">Designed To Command Attention</h2>
+            <div id="benefits-grid" class="benefits-grid"></div>
+          </div>
+          <div class="stage-clear-col" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 7. PRODUCT SPECIFICATIONS -->
+      <section id="specs" class="section-editorial">
+        <div class="container split-layout">
+          <div class="editorial-col">
+            <span class="scene-kicker">07 &middot; SPECIFICATIONS</span>
+            <h2 class="section-title">Technical Profile</h2>
+            <dl id="specs-list" class="specs-list glass-card"></dl>
+          </div>
+          <div class="stage-clear-col" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 8. PROMOTION & PRICING -->
+      <section id="pricing" class="section-editorial">
+        <div class="container split-layout">
+          <div class="editorial-col">
+            <span class="scene-kicker">08 &middot; OFFER &amp; PRICING</span>
+            <h2 class="section-title">Commercial Release Offer</h2>
+            <div id="pricing-card-slot"></div>
+          </div>
+          <div class="stage-clear-col" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 9. FAQ -->
+      <section id="faq" class="section-editorial">
+        <div class="container split-layout">
+          <div class="editorial-col">
+            <span class="scene-kicker">09 &middot; FREQUENT QUESTIONS</span>
+            <h2 class="section-title">Essential Answers</h2>
+            <div id="faq-list" class="faq-list"></div>
+          </div>
+          <div class="stage-clear-col" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- 10. FINAL PURCHASE SECTION (SCENE 05 — FINAL HERO) -->
+      <section id="purchase" class="section-stage section-final-hero">
+        <div class="container final-hero-grid">
+          <div class="final-visual-spacer" aria-hidden="true"></div>
+          <div id="final-purchase-slot" class="final-purchase-card glass-card"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>RIDHO DIGITAL STUDIO &middot; V7 CINEMATIC HYPERMOTION</span>
+        <button type="button" class="footer-studio-link js-open-studio" data-studio-tab="export">
+          Customize &amp; Export Site
+        </button>
+      </div>
+    </footer>
+
+    <!-- Sticky Mobile Purchase Bar -->
+    <div id="sticky-mobile-bar" class="sticky-mobile-bar" aria-label="Quick purchase bar"></div>
+
+    <!-- Client Studio Dashboard Drawer -->
+    <div id="studio-drawer-root" class="studio-root" aria-hidden="true"></div>
+
+    <div id="studio-toast" class="studio-toast" role="status" aria-live="polite"></div>
+
+  </body>
+</html>
